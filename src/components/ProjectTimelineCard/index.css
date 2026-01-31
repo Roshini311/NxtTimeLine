@@ -1,0 +1,40 @@
+/* Write your CSS here */
+.project-card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  color: #ffffff;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-title {
+  font-size: 20px;
+}
+
+.project-description {
+  margin-top: 10px;
+  color: #e2e8f0;
+}
+
+.visit-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #0967d2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.visit-link:hover {
+  text-decoration: underline;
+}

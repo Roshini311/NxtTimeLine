@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.timeline-view-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 30px;
+  font-family: Roboto;
+}
+
+.main-heading {
+  text-align: center;
+  color: #171f46;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.highlight-text {
+  color: #2b237c;
+}
